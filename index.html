@@ -3,73 +3,98 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfólio de Victor Chevalier Lopes, estudante do 7º período de Engenharia de Software. Projetos em desenvolvimento web, APIs e produtos digitais.">
-<title>Victor Chevalier Lopes | Engenharia de Software</title>
+<meta name="theme-color" content="#080b14">
+<meta name="description" content="Victor Chevalier Lopes — estudante do 7º período de Engenharia de Software. Desenvolvimento web, APIs, automação e produtos digitais.">
+<title>Victor Chevalier Lopes | Desenvolvedor de Software</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="ambient-light"></div>
-<header class="reveal">
-<div class="badge-hero">Disponível para oportunidades em tecnologia</div>
-<h1>Transformando ideias em <span class="gradient-text">software que gera valor</span></h1>
-<p>Sou <strong>Victor Chevalier Lopes</strong>, estudante do <strong>7º período de Engenharia de Software</strong> na Universidade Severino Sombra. Desenvolvo aplicações web, APIs e soluções digitais com foco em qualidade, organização e experiência do usuário.</p>
+<div class="background-grid"></div>
+<div class="orb orb-one"></div>
+<div class="orb orb-two"></div>
+<nav class="navbar">
+  <a class="brand" href="#inicio"><span class="brand-mark">V</span><span>victor<span class="brand-dot">.</span>dev</span></a>
+  <div class="nav-links"><a href="#sobre">Sobre</a><a href="#tecnologias">Tecnologias</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div>
+  <a class="nav-cta" href="mailto:victordevpbi@gmail.com">Vamos conversar <span>↗</span></a>
+</nav>
+<header class="hero" id="inicio">
+  <div class="hero-copy reveal">
+    <div class="eyebrow"><span class="status-dot"></span> DISPONÍVEL PARA OPORTUNIDADES</div>
+    <p class="hero-kicker">OLÁ, EU SOU VICTOR CHEVALIER LOPES</p>
+    <h1>Construindo ideias.<br><span class="gradient-text">Desenvolvendo o futuro.</span></h1>
+    <p class="hero-description">Estudante do <strong>7º período de Engenharia de Software</strong> na Universidade Severino Sombra. Transformo problemas reais em aplicações web, APIs e produtos digitais.</p>
+    <div class="hero-actions"><a class="button button-primary" href="#projetos">Explorar projetos <span>↘</span></a><a class="button button-ghost" href="https://www.linkedin.com/in/victor-lopes-48156030b" target="_blank" rel="noopener noreferrer">Conectar no LinkedIn <span>↗</span></a></div>
+    <div class="hero-socials"><a href="https://github.com/Chevalier13" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><span></span><a href="mailto:victordevpbi@gmail.com">E-MAIL ↗</a><span></span><a href="https://www.linkedin.com/in/victor-lopes-48156030b" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a></div>
+  </div>
+  <div class="hero-visual reveal">
+    <div class="code-window">
+      <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>victor.ts</span><span class="window-lang">TYPESCRIPT</span></div>
+      <div class="code-content">
+        <p><span class="code-purple">const</span> <span class="code-blue">developer</span> = {</p>
+        <p class="indent"><span class="code-cyan">name</span>: <span class="code-green">'Victor Lopes'</span>,</p>
+        <p class="indent"><span class="code-cyan">area</span>: <span class="code-green">'Software Engineering'</span>,</p>
+        <p class="indent"><span class="code-cyan">period</span>: <span class="code-orange">'7º período'</span>,</p>
+        <p class="indent"><span class="code-cyan">focus</span>: [</p>
+        <p class="indent2"><span class="code-green">'Web Development'</span>,</p>
+        <p class="indent2"><span class="code-green">'Backend & APIs'</span>,</p>
+        <p class="indent2"><span class="code-green">'Digital Products'</span></p>
+        <p class="indent">],</p>
+        <p class="indent"><span class="code-cyan">learning</span>: <span class="code-purple">true</span></p>
+        <p>};</p>
+        <p class="code-comment">// sempre evoluindo<span class="cursor">_</span></p>
+      </div>
+      <div class="code-footer"><span><i></i> OPEN TO WORK</span><span>BR · 2026</span></div>
+    </div>
+    <div class="floating-chip chip-top">⌘ <span>Build</span></div><div class="floating-chip chip-bottom"><span class="chip-spark">✳</span> Criatividade + Código</div>
+  </div>
+  <div class="hero-bottom"><span>ENGENHARIA DE SOFTWARE · UNIVERSIDADE SEVERINO SOMBRA</span><a href="#sobre">ROLE PARA DESCOBRIR <span>↓</span></a></div>
 </header>
 <main class="container">
-<section class="reveal">
-<h2 class="section-title">Sobre mim</h2>
-<div class="about-card glass-panel"><p>Minha formação combina fundamentos de engenharia de software com prática em projetos acadêmicos, comerciais e de aplicação real. Tenho explorado o desenvolvimento full-stack, integração de serviços, modelagem de APIs e construção de produtos digitais. Busco evoluir continuamente e transformar necessidades concretas em soluções funcionais e bem estruturadas.</p></div>
+<section class="about-section section reveal" id="sobre">
+  <div class="section-heading"><span class="section-index">01 / SOBRE</span><h2>Além do código,<br><span class="muted-heading">o que me move.</span></h2></div>
+  <div class="about-content"><p class="about-lead">Gosto de transformar desafios em soluções digitais úteis, bem construídas e pensadas para pessoas.</p><p class="body-copy">Minha trajetória combina fundamentos de engenharia de software com experiência prática em projetos acadêmicos, comerciais e de aplicação real. Tenho explorado o desenvolvimento full-stack, integração de serviços, modelagem de APIs e construção de produtos digitais. Busco oportunidades para contribuir, aprender com bons times e evoluir como profissional.</p>
+  <div class="stats-row"><div class="stat"><strong>7º</strong><span>PERÍODO</span></div><div class="stat"><strong>08<span>+</span></strong><span>PROJETOS E EXPERIMENTOS</span></div><div class="stat"><strong>Full</strong><span>STACK EM EVOLUÇÃO</span></div></div></div>
 </section>
-<section class="reveal">
-<h2 class="section-title">Tecnologias e conhecimentos</h2>
-<div class="skills-grid">
-<div class="skill-pill">Java · Spring Boot</div><div class="skill-pill">PHP · aplicações web</div><div class="skill-pill">Python · Flask · Django</div><div class="skill-pill">HTML · CSS · JavaScript</div><div class="skill-pill">REST APIs · DTOs · Validação</div><div class="skill-pill">SQL · MariaDB · Supabase</div><div class="skill-pill">Git · GitHub</div><div class="skill-pill">Vercel · Deploy</div><div class="skill-pill">WordPress · E-commerce</div><div class="skill-pill">POO · Padrões de Projeto</div>
-</div>
+<section class="section reveal" id="tecnologias">
+  <div class="section-heading"><span class="section-index">02 / STACK</span><h2>Ferramentas que<br><span class="muted-heading">uso para construir.</span></h2></div>
+  <div class="skills-layout"><div class="skills-intro"><p class="body-copy">Tecnologias e conceitos que venho aplicando nos meus projetos e aprofundando ao longo da graduação.</p><span class="mono-note">CURIOSIDADE É PARTE DO PROCESSO_</span></div>
+  <div class="skills-groups">
+    <div class="skill-group"><h3>DESENVOLVIMENTO</h3><div class="skill-tags"><span>Java</span><span>Spring Boot</span><span>PHP</span><span>Python</span><span>Flask</span><span>Django</span><span>JavaScript</span><span>TypeScript</span><span>HTML & CSS</span></div></div>
+    <div class="skill-group"><h3>DADOS & BACKEND</h3><div class="skill-tags"><span>REST APIs</span><span>SQL</span><span>MariaDB</span><span>Supabase</span><span>DTOs</span><span>Validação</span></div></div>
+    <div class="skill-group"><h3>FERRAMENTAS & CONCEITOS</h3><div class="skill-tags"><span>Git & GitHub</span><span>Vercel</span><span>WordPress</span><span>JUnit</span><span>UML</span><span>POO</span><span>Design Patterns</span><span>IoC / DI</span></div></div>
+  </div></div>
 </section>
-<section>
-<h2 class="section-title reveal">Projetos em destaque</h2>
-<div class="project-showcase glass-panel reveal" style="border-left:4px solid var(--accent-primary)">
-<div class="project-header"><h3>SapataCalcEng</h3><span class="status-badge">Produto web · SaaS</span></div>
-<p class="project-description">Aplicação web voltada ao dimensionamento de sapatas, reunindo ferramentas de cálculo em uma experiência digital. Projeto com foco em produto, interface, autenticação e evolução comercial.</p>
-<div class="tech-stack-mini"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Vercel</span><span>Stripe</span></div>
-<div class="btn-group"><a href="https://sapatacalceng.vercel.app/" class="btn btn-glow" target="_blank" rel="noopener noreferrer">Acessar aplicação</a><a href="https://github.com/Chevalier13/sapatacalceng" class="btn btn-text" target="_blank" rel="noopener noreferrer">Código no GitHub →</a></div>
-</div>
-<div class="project-showcase glass-panel reveal" style="border-left:4px solid var(--accent-secondary)">
-<div class="project-header"><h3>Diário Oficial Digital · Paracambi</h3><span class="status-badge">Sistema de uso real</span></div>
-<p class="project-description">Sistema para publicação e consulta de atos oficiais, com gerenciamento de publicações, usuários e secretarias. Trabalha com documentos PDF e recursos de busca, priorizando transparência e acesso à informação.</p>
-<div class="tech-stack-mini"><span>PHP</span><span>MariaDB</span><span>JavaScript</span><span>JSON</span><span>Quill.js</span><span>PDF</span></div>
-<div class="btn-group"><a href="https://doeletronico.paracambi.rj.gov.br/" class="btn btn-glow" target="_blank" rel="noopener noreferrer">Acessar portal</a></div>
-</div>
-<div class="project-showcase glass-panel reveal" style="border-left:4px solid var(--accent-primary)">
-<div class="project-header"><h3>Mota Imports</h3><span class="status-badge">Projeto comercial</span></div>
-<p class="project-description">Presença digital para uma loja de smartphones e acessórios importados, com catálogo e navegação voltados ao comércio online.</p>
-<div class="tech-stack-mini"><span>WordPress</span><span>E-commerce</span><span>Catálogo</span><span>Design responsivo</span></div>
-<div class="btn-group"><a href="https://motaimports.com.br/" class="btn btn-glow" target="_blank" rel="noopener noreferrer">Acessar loja</a></div>
-</div>
-<div class="other-projects">
-<div class="project-card glass-panel reveal"><h3>API de Funcionários</h3><p class="project-description">API REST em Java e Spring Boot para gerenciamento de funcionários e departamentos.</p><p class="project-details">Prática de arquitetura em camadas, DTOs, mapeamento, validação, tratamento de erros HTTP e filtros.</p><div class="tech-stack-mini"><span>Java</span><span>Spring Boot</span><span>Maven</span><span>REST</span></div><div class="btn-group mt-auto"><a href="https://github.com/Chevalier13/funcionarios-api" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Ver código →</a></div></div>
-<div class="project-card glass-panel reveal"><h3>VassCommerce API</h3><p class="project-description">API de comércio explorando a separação entre controllers e models e os conceitos de Inversão de Controle e Injeção de Dependência.</p><p class="project-details">Uso de interfaces, serviços, injeção por construtor e organização de responsabilidades.</p><div class="tech-stack-mini"><span>Java</span><span>Spring Boot</span><span>IoC / DI</span></div><div class="btn-group mt-auto"><a href="https://github.com/Chevalier13/vasscommerce" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Ver código →</a></div></div>
-<div class="project-card glass-panel reveal"><h3>Padrões de Projeto em Java</h3><p class="project-description">Exercícios práticos de padrões de projeto aplicados a diferentes cenários, com foco em soluções reutilizáveis.</p><p class="project-details">Estudos incluem Singleton, Factory Method, Abstract Factory, Bridge, Decorator, Observer, Visitor e Iterator, além de testes e diagramas UML nos projetos correspondentes.</p><div class="tech-stack-mini"><span>Java</span><span>POO</span><span>JUnit</span><span>UML</span></div><div class="btn-group mt-auto"><a href="https://github.com/Chevalier13" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Explorar GitHub →</a></div></div>
-<div class="project-card glass-panel reveal"><h3>PromptForge</h3><p class="project-description">Ferramenta web experimental para estruturar prompts com instruções, técnicas e formatos de saída configuráveis.</p><p class="project-details">Interface dinâmica para facilitar a composição e organização de prompts para modelos de linguagem.</p><div class="tech-stack-mini"><span>JavaScript</span><span>Tailwind CSS</span><span>Vercel</span></div><div class="btn-group mt-auto"><a href="https://prompt-forge-blue-chi.vercel.app/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Abrir projeto</a><a href="https://github.com/Chevalier13/prompt-forge" class="btn btn-text" target="_blank" rel="noopener noreferrer">Código →</a></div></div>
-<div class="project-card glass-panel reveal"><h3>Corpo Leve · 14 Dias</h3><p class="project-description">Landing page de produto digital, com atenção à apresentação da oferta, responsividade e fluxo de conversão.</p><div class="tech-stack-mini"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="btn-group mt-auto"><a href="https://leve-14-dias.lovable.app/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Ver landing page</a><a href="https://github.com/Chevalier13/leve-14-dias" class="btn btn-text" target="_blank" rel="noopener noreferrer">Código →</a></div></div>
-</div>
+<section class="section projects-section" id="projetos">
+  <div class="section-heading reveal"><span class="section-index">03 / PORTFÓLIO</span><h2>Projetos que tiram<br><span class="muted-heading">ideias do papel.</span></h2><p class="section-description">Uma seleção de aplicações, sistemas e estudos que representam minha evolução prática.</p></div>
+  <article class="featured-project reveal">
+    <div class="featured-top"><span class="project-number">PROJETO 01 · DESTAQUE</span><span class="project-type">MICRO-SAAS / PRODUTO DIGITAL</span></div>
+    <div class="featured-body"><div><h3>Sapata<span>Calc</span>Eng</h3><p>Aplicação web voltada ao dimensionamento de sapatas, desenvolvida com visão de produto: experiência de uso, autenticação, integração de pagamentos e evolução de um serviço digital para engenharia.</p><div class="tech-stack"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Stripe</span><span>Vercel</span></div><div class="project-links"><a class="button button-primary" href="https://sapatacalceng.vercel.app/" target="_blank" rel="noopener noreferrer">Conhecer aplicação ↗</a><a class="text-link" href="https://github.com/Chevalier13/sapatacalceng" target="_blank" rel="noopener noreferrer">Código no GitHub ↗</a></div></div><div class="featured-visual"><div class="blueprint"><div class="blueprint-grid"></div><div class="blueprint-shape"><div></div><span>BASE / 01</span></div><span class="blueprint-label">ENGINEERING TOOL</span><span class="blueprint-coordinate">SCE — 001</span></div></div></div>
+  </article>
+  <div class="project-grid">
+    <article class="project-card reveal"><div class="card-meta"><span>02</span><span>SISTEMA WEB</span></div><h3>Diário Oficial Digital</h3><p>Sistema para publicação e consulta de atos oficiais, com gerenciamento de publicações, usuários e secretarias, editor de conteúdo e documentos PDF.</p><div class="tech-stack"><span>PHP</span><span>MariaDB</span><span>JavaScript</span><span>JSON</span><span>Quill.js</span></div><a class="card-link" href="https://doeletronico.paracambi.rj.gov.br/" target="_blank" rel="noopener noreferrer">Acessar portal ↗</a></article>
+    <article class="project-card reveal"><div class="card-meta"><span>03</span><span>E-COMMERCE</span></div><h3>Mota Imports</h3><p>Presença digital para loja de smartphones e acessórios importados, com catálogo e navegação orientados ao comércio online.</p><div class="tech-stack"><span>WordPress</span><span>E-commerce</span><span>Responsivo</span></div><a class="card-link" href="https://motaimports.com.br/" target="_blank" rel="noopener noreferrer">Visitar loja ↗</a></article>
+    <article class="project-card reveal"><div class="card-meta"><span>04</span><span>API REST</span></div><h3>Funcionários API</h3><p>API em Java e Spring Boot para gerenciamento de funcionários e departamentos, com arquitetura em camadas, DTOs, validação e tratamento de erros.</p><div class="tech-stack"><span>Java</span><span>Spring Boot</span><span>Maven</span><span>REST</span></div><a class="card-link" href="https://github.com/Chevalier13/funcionarios-api" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></article>
+    <article class="project-card reveal"><div class="card-meta"><span>05</span><span>BACKEND</span></div><h3>VassCommerce API</h3><p>API de comércio explorando interfaces, serviços, injeção por construtor e os conceitos de Inversão de Controle e Injeção de Dependência.</p><div class="tech-stack"><span>Java</span><span>Spring Boot</span><span>IoC / DI</span></div><a class="card-link" href="https://github.com/Chevalier13/vasscommerce" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></article>
+    <article class="project-card reveal"><div class="card-meta"><span>06</span><span>ESTUDOS / JAVA</span></div><h3>Padrões de Projeto</h3><p>Implementações práticas de padrões como Singleton, Factory Method, Abstract Factory, Bridge, Decorator, Observer, Visitor e Iterator, com testes e UML.</p><div class="tech-stack"><span>Java</span><span>JUnit</span><span>UML</span><span>POO</span></div><a class="card-link" href="https://github.com/Chevalier13" target="_blank" rel="noopener noreferrer">Explorar GitHub ↗</a></article>
+    <article class="project-card reveal"><div class="card-meta"><span>07</span><span>FERRAMENTA WEB</span></div><h3>PromptForge</h3><p>Ferramenta experimental para estruturar prompts com instruções, técnicas e formatos de saída configuráveis.</p><div class="tech-stack"><span>JavaScript</span><span>Tailwind CSS</span><span>Vercel</span></div><a class="card-link" href="https://prompt-forge-blue-chi.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir projeto ↗</a><a class="text-link" href="https://github.com/Chevalier13/prompt-forge" target="_blank" rel="noopener noreferrer">Código ↗</a></article>
+    <article class="project-card reveal"><div class="card-meta"><span>08</span><span>LANDING PAGE</span></div><h3>Corpo Leve · 14 Dias</h3><p>Landing page de produto digital, com foco na apresentação da oferta, responsividade e fluxo de conversão.</p><div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="card-link" href="https://leve-14-dias.lovable.app/" target="_blank" rel="noopener noreferrer">Ver landing page ↗</a><a class="text-link" href="https://github.com/Chevalier13/leve-14-dias" target="_blank" rel="noopener noreferrer">Código ↗</a></article>
+  </div>
 </section>
-<section class="reveal">
-<h2 class="section-title">Experiência prática: Diário Oficial Digital</h2>
-<div class="case-study glass-panel"><div class="case-grid">
-<div class="case-col"><h4><span class="icon">⚙️</span> Necessidade</h4><p>Facilitar a publicação e consulta de documentos oficiais, tornando o acesso ao conteúdo mais organizado para cidadãos e equipe responsável.</p></div>
-<div class="case-col"><h4><span class="icon">💡</span> Solução desenvolvida</h4><p>Aplicação web com gerenciamento de publicações, integração com banco de dados, editor de conteúdo e organização de arquivos PDF.</p></div>
-</div><div class="case-footer"><p><strong>Aprendizados:</strong> desenvolvimento orientado a necessidades reais, organização de dados, controle de acesso e manutenção de sistemas.</p></div></div>
+<section class="case-section section reveal">
+  <div class="section-heading"><span class="section-index">04 / NA PRÁTICA</span><h2>Do problema à<br><span class="muted-heading">solução real.</span></h2></div>
+  <div class="case-panel"><div class="case-label">ESTUDO DE CASO · DIÁRIO OFICIAL DIGITAL</div><div class="case-columns"><div><span class="case-icon">↗</span><h3>O desafio</h3><p>Facilitar a publicação e consulta de documentos oficiais, tornando o acesso ao conteúdo mais organizado para cidadãos e equipe responsável.</p></div><div><span class="case-icon">⌘</span><h3>A solução</h3><p>Aplicação web com gerenciamento de publicações, integração com banco de dados, editor de conteúdo e organização de arquivos PDF.</p></div><div><span class="case-icon">✳</span><h3>O aprendizado</h3><p>Desenvolvimento orientado a necessidades reais, organização de dados, controle de acesso e manutenção de sistemas.</p></div></div></div>
+</section>
+<section class="contact-section reveal" id="contato">
+  <span class="section-index">05 / CONTATO</span><h2>Vamos construir<br><span class="gradient-text">algo relevante?</span></h2><p>Estou aberto a oportunidades de estágio, colaboração e novos desafios em tecnologia.</p>
+  <div class="contact-actions"><a class="button button-primary" href="mailto:victordevpbi@gmail.com">Enviar um e-mail ↗</a><a class="button button-ghost" href="https://www.linkedin.com/in/victor-lopes-48156030b" target="_blank" rel="noopener noreferrer">Meu LinkedIn ↗</a></div>
 </section>
 </main>
-<footer><div class="glass-panel footer-content"><p>Desenvolvido por <strong>Victor Chevalier Lopes</strong>.</p><p class="footer-links">victordevpbi@gmail.com &nbsp;·&nbsp; <a href="https://github.com/Chevalier13" target="_blank" rel="noopener noreferrer">github.com/Chevalier13</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/victor-lopes-48156030b" target="_blank" rel="noopener noreferrer">LinkedIn</a></p></div></footer>
+<footer><a class="brand" href="#inicio"><span class="brand-mark">V</span><span>victor<span class="brand-dot">.</span>dev</span></a><p>Desenvolvido por Victor Chevalier Lopes · 2026</p><a href="https://github.com/Chevalier13" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></footer>
 <script>
-const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
-const observer = new IntersectionObserver((entries, observer) => {
- entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('active'); observer.unobserve(entry.target); } });
-}, observerOptions);
+const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }); }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
 </script>
 </body>
